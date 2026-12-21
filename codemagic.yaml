@@ -102,7 +102,8 @@ workflows:
 
   ios-simulator:
     name: iOS simulator build (unsigned, for demos)
-    <<: *instance
+    # No instance_type on purpose: the team's default instance type applies (Tallinn M6 test).
+    max_build_duration: 60
     environment:
       <<: *env
     triggering: *triggering
